@@ -1,0 +1,6 @@
+namespace Models;
+
+public class Computer : Thing
+{
+    public Computer(int number) : base("Компьютер", number) { }
+} 
